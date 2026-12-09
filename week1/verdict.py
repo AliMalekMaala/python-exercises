@@ -1,11 +1,10 @@
-response_time = 2.1
+response_time = 7.2
 correct = True
 
-if correct is True:
-    if response_time > 5:
+if correct is False:
+        print("FAIL")
+elif response_time > 5:
         print("SLOW")
-    else:
+else:
         print("PASS")
-elif correct is False:
-    print("FAIL")
     
