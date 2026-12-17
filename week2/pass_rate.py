@@ -9,4 +9,4 @@ z = pass_rate(0,0)
 
 print("x:",x)#expect : 60.0
 print("y:",y)#expect : 100.0
-print("z:",z)
+print("z:",z)#expect : None
