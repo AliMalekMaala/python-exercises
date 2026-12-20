@@ -8,3 +8,8 @@ return inside body of function
 - اليوم تعلمنا فكرتين مهمين يلي هنن ال 
 default value: كيف نعطي قيمة ابتدائية للبرامتر
 keyword arguments : استخدام اسماء البارامترز بال calls 
+
+# ي 3
+- تعلمت بهاد اليوم عن ال scope 
+وكيف بستدعي function inside function 
+وكانت الجلسة واضحة والامور تمام 
