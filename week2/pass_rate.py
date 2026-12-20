@@ -3,10 +3,15 @@ def pass_rate(passed,total):
         return None
     return passed/total*100
 
-x = pass_rate(3,5) 
-y = pass_rate(5,5) 
-z = pass_rate(0,0)
+def report_line(passed,total):
+    rate = pass_rate(passed,total) 
+   
+    if rate == None:
+        print("No questions sent")
+    else:
+         print("Passed:",passed,"/",total,"->",rate,"%")
 
-print("x:",x)#expect : 60.0
-print("y:",y)#expect : 100.0
-print("z:",z)#expect : None
+report_line(7,10)#expect 70.0
+report_line(10,10)#expect 100.0
+report_line(0,5)#expect 0.0
+report_line(0,0)#expect No questions sent
