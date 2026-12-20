@@ -4,4 +4,4 @@ def make_plate():
 
 dish = make_plate()
 print(dish) #shawarma
-print(sause) #expect error 
+#print(sause) #expect error 
